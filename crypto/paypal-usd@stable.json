@@ -1,0 +1,18 @@
+{
+  "_id": "paypal-usd@stable",
+  "asset": "paypal-usd",
+  "platform": "stable",
+  "type": "token",
+  "name": "PayPal USD",
+  "symbol": "PYUSD",
+  "address": "0x28f1f38a9f7db1f769a71af0a13e8bace2ab0e9f",
+  "logo": "paypal-usd.svg",
+  "supported": false,
+  "coingecko": {
+    "id": "paypal-usd"
+  },
+  "coinmarketcap": {
+    "id": 27772,
+    "slug": "paypal-usd"
+  }
+}
