@@ -1,4 +1,5 @@
 {
+  "deprecated": true,
   "_id": "ravedao@binance-smart-chain",
   "asset": "ravedao",
   "platform": "binance-smart-chain",
