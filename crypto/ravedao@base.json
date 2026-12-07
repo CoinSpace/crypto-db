@@ -1,4 +1,5 @@
 {
+  "deprecated": true,
   "_id": "ravedao@base",
   "asset": "ravedao",
   "platform": "base",
