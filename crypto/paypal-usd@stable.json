@@ -1,4 +1,5 @@
 {
+  "deprecated": true,
   "_id": "paypal-usd@stable",
   "asset": "paypal-usd",
   "platform": "stable",
