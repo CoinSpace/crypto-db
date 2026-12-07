@@ -1,4 +1,5 @@
 {
+  "deprecated": true,
   "_id": "story@binance-smart-chain",
   "asset": "story",
   "platform": "binance-smart-chain",
