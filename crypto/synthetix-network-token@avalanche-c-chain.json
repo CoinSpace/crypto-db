@@ -1,4 +1,5 @@
 {
+  "deprecated": true,
   "_id": "synthetix-network-token@avalanche-c-chain",
   "asset": "synthetix-network-token",
   "platform": "avalanche-c-chain",
