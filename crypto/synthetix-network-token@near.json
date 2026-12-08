@@ -1,4 +1,5 @@
 {
+  "deprecated": true,
   "_id": "synthetix-network-token@near",
   "asset": "synthetix-network-token",
   "platform": "near",
